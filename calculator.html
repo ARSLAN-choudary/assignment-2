@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 flex justify-center items-center h-screen">
+
+<div class="bg-white p-6 rounded-lg shadow-lg w-80">
+
+  <h2 class="text-2xl font-bold text-center mb-4">Simple Calculator</h2>
+
+  <!-- Input Fields -->
+  <input type="text" id="num1" placeholder="Enter first number"
+    class="w-full mb-3 p-2 border rounded">
+
+  <input type="text" id="num2" placeholder="Enter second number"
+    class="w-full mb-4 p-2 border rounded">
+
+  <!-- Buttons -->
+  <div class="grid grid-cols-2 gap-2 mb-3">
+    <button onclick="calculate('add')" class="bg-blue-500 text-white p-2 rounded">Add</button>
+    <button onclick="calculate('sub')" class="bg-green-500 text-white p-2 rounded">Subtract</button>
+    <button onclick="calculate('mul')" class="bg-yellow-500 text-white p-2 rounded">Multiply</button>
+    <button onclick="calculate('div')" class="bg-red-500 text-white p-2 rounded">Divide</button>
+  </div>
+
+  <!-- Clear Button -->
+  <button onclick="clearFields()" class="w-full bg-gray-500 text-white p-2 rounded mb-3">
+    Clear
+  </button>
+
+  <!-- Result -->
+  <div id="result" class="text-center font-semibold text-lg"></div>
+
+</div>
+    <script src="calculator.js"></script>
+</body>
+</html>
